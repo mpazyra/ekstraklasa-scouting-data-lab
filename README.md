@@ -1,6 +1,7 @@
 # PKO BP Ekstraklasa 26/27 — Data Lab
 
 Interactive Streamlit scouting and decision-support application for **PKO BP Ekstraklasa (2026/27)** built on **FotMob** player statistics.
+- Application code was written with AI assistance and manually reviewed and verified.
 
 > **Data snapshot:** Statistics reflect **23.11 (after Matchday 15)**.
 
