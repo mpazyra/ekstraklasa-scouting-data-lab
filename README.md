@@ -33,42 +33,42 @@ The app ranks players using a **100-point weighted percentile scoring model** ra
 
 ## Example Workflow: Pressing / Box-Threat Striker (Snapshot: 23.11, after Matchday 15)
 
-1. **Cohort & Filters (`assets/01-filters-cohort.png`)**
+1. **Cohort & Filters (`python/01-filters-cohort.png`)**
    - Position: `ST` with **Main or alternative** matching (`n = 56` in the benchmark pool).
    - Minutes slider set to `400–1350` (players near the lower edge, e.g., `414` minutes, can appear depending on source values/rounding).
    - Team and name filters left open to keep a league-wide benchmark.
 
-   ![Filters and benchmark cohort](assets/01-filters-cohort.png)
+   ![Filters and benchmark cohort](python/01-filters-cohort.png)
 
-2. **Metric Selection & 100-Point Weights (`assets/02-weights-100pts.png`)**
+2. **Metric Selection & 100-Point Weights (`python/02-weights-100pts.png`)**
    - Selected 4 metrics (`More = better`) totaling **100 / 100 pts**:
      - `Possession won final 3rd per 90` — **50 pts**
      - `Defensive actions per 90` — **25 pts**
      - `Shots on target per 90` — **15 pts**
      - `Expected goals (xG) per 90` — **10 pts**
 
-   ![Weighted scouting score setup](assets/02-weights-100pts.png)
+   ![Weighted scouting score setup](python/02-weights-100pts.png)
 
-3. **Custom Table Layout & Ranking (`assets/03-ranking-table.png`)**
+3. **Custom Table Layout & Ranking (`python/03-ranking-table.png`)**
    - Customized visible columns via FotMob section tiles (`Top stats`, `Attack`, `Defense`), adding `Goals per 90` alongside the scored metrics.
    - Displays color-coded section legend, `⭐ Scouting score`, and CSV export (`ekstraklasa_scouting_main.csv`).
 
-   ![Main ranking table](assets/03-ranking-table.png)
+   ![Main ranking table](python/03-ranking-table.png)
 
-4. **Score Breakdown & Percentiles (`assets/04-score-breakdown.png`)**
+4. **Score Breakdown & Percentiles (`python/04-score-breakdown.png`)**
    - Breaks down each player's total into `(pts / w)` and `(pct)` inside the `ST` benchmark group, with CSV export (`ekstraklasa_scouting_breakdown.csv`).
 
-   ![Score breakdown by metric](assets/04-score-breakdown.png)
+   ![Score breakdown by metric](python/04-score-breakdown.png)
 
 ## Repository Structure
 
 ```text
 .
-├── app.py                  # Streamlit application (or python/app.py if nested)
-├── requirements.txt
-├── .gitignore
 ├── README.md
-└── assets/
+└── python/
+    ├── app.py
+    ├── requirements.txt
+    ├── .gitignore
     ├── 01-filters-cohort.png
     ├── 02-weights-100pts.png
     ├── 03-ranking-table.png
@@ -78,11 +78,9 @@ The app ranks players using a **100-point weighted percentile scoring model** ra
 ## Run Locally
 
 ```bash
-pip install -r requirements.txt
-streamlit run app.py
+pip install -r python/requirements.txt
+streamlit run python/app.py
 ```
-
-*(If you place the app inside a `python/` folder, run `streamlit run python/app.py` and keep any local CSV/legend files in the expected relative location.)*
 
 ## Data Attribution & Disclaimer
 
