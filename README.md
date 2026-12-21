@@ -2,7 +2,7 @@
 
 Interactive Streamlit scouting and decision-support application for **PKO BP Ekstraklasa (2026/27)** built on **FotMob** player statistics.
 - Application code was written with AI assistance and manually reviewed and verified.
-- 
+
 **Personal & educational use only (not legal advice).** This is an independent portfolio prototype. **No raw FotMob datasets or scraped files are included in this repository**—users must supply their own local CSV files. Reference metrics are not affiliated with, endorsed by, or licensed from FotMob, and the repository is not intended for commercial distribution.
 
 > **Data snapshot:** Statistics reflect **23.11 (after Matchday 15)**.
