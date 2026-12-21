@@ -38,41 +38,41 @@ The app ranks players using a **100-point weighted percentile scoring model** ra
    - Minutes slider set to `400–1350` (players near the lower edge, e.g., `414` minutes, can appear depending on source values/rounding).
    - Team and name filters left open to keep a league-wide benchmark.
 
-   ![01-filters-cohort.png](python/01-filters-cohort.png)
+   ![Filters and benchmark cohort](01-filters-cohort.png)
 
-2. **Metric Selection & 100-Point Weights (`python/02-weights-100pts.png`)**
+2. **Metric Selection & 100-Point Weights (`02-weights-100pts.png`)**
    - Selected 4 metrics (`More = better`) totaling **100 / 100 pts**:
      - `Possession won final 3rd per 90` — **50 pts**
      - `Defensive actions per 90` — **25 pts**
      - `Shots on target per 90` — **15 pts**
      - `Expected goals (xG) per 90` — **10 pts**
 
-   ![Weighted scouting score setup](python/02-weights-100pts.png)
+   ![Weighted scouting score setup](02-weights-100pts.png)
 
-3. **Custom Table Layout & Ranking (`python/03-ranking-table.png`)**
+3. **Custom Table Layout & Ranking (`03-ranking-table.png`)**
    - Customized visible columns via FotMob section tiles (`Top stats`, `Attack`, `Defense`), adding `Goals per 90` alongside the scored metrics.
    - Displays color-coded section legend, `⭐ Scouting score`, and CSV export (`ekstraklasa_scouting_main.csv`).
 
-   ![Main ranking table](python/03-ranking-table.png)
+   ![Main ranking table](03-ranking-table.png)
 
-4. **Score Breakdown & Percentiles (`python/04-score-breakdown.png`)**
+4. **Score Breakdown & Percentiles (`04-score-breakdown.png`)**
    - Breaks down each player's total into `(pts / w)` and `(pct)` inside the `ST` benchmark group, with CSV export (`ekstraklasa_scouting_breakdown.csv`).
 
-   ![Score breakdown by metric](python/04-score-breakdown.png)
+   ![Score breakdown by metric](04-score-breakdown.png)
 
 ## Repository Structure
 
 ```text
 .
 ├── README.md
+├── 01-filters-cohort.png
+├── 02-weights-100pts.png
+├── 03-ranking-table.png
+├── 04-score-breakdown.png
 └── python/
     ├── app.py
     ├── requirements.txt
-    ├── .gitignore
-    ├── 01-filters-cohort.png
-    ├── 02-weights-100pts.png
-    ├── 03-ranking-table.png
-    └── 04-score-breakdown.png
+    └── .gitignore
 ```
 
 ## Run Locally
