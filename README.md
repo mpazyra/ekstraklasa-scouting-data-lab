@@ -33,7 +33,7 @@ The app ranks players using a **100-point weighted percentile scoring model** ra
 
 ## Example Workflow: Pressing / Box-Threat Striker (Snapshot: 23.11, after Matchday 15)
 
-1. **Cohort & Filters (`python/01-filters-cohort.png`)**
+1. **Cohort & Filters (`01-filters-cohort.png`)**
    - Position: `ST` with **Main or alternative** matching (`n = 56` in the benchmark pool).
    - Minutes slider set to `400–1350` (players near the lower edge, e.g., `414` minutes, can appear depending on source values/rounding).
    - Team and name filters left open to keep a league-wide benchmark.
