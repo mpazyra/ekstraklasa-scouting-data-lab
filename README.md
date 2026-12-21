@@ -38,7 +38,7 @@ The app ranks players using a **100-point weighted percentile scoring model** ra
    - Minutes slider set to `400–1350` (players near the lower edge, e.g., `414` minutes, can appear depending on source values/rounding).
    - Team and name filters left open to keep a league-wide benchmark.
 
-   ![Filters and benchmark cohort](python/01-filters-cohort.png)
+   ![01-filters-cohort.png](python/01-filters-cohort.png)
 
 2. **Metric Selection & 100-Point Weights (`python/02-weights-100pts.png`)**
    - Selected 4 metrics (`More = better`) totaling **100 / 100 pts**:
